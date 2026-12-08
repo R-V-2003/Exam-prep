@@ -6,11 +6,13 @@ export class LoginView {
     this.onLoginSuccess = onLoginSuccess;
     this.mode = 'login'; // 'login' | 'register'
     this.error = '';
+    this.notice = '';
     this.isLoading = false;
-    this.useCloud = supabaseService.isConfigured();
+    this.useCloud = supabaseService.isCloudReachable();
   }
 
   render(container) {
+    this.useCloud = supabaseService.isCloudReachable();
     container.innerHTML = `
       <div class="login-screen">
         <div class="login-bg-gradient"></div>
@@ -21,6 +23,7 @@ export class LoginView {
             </div>
             <h1>GovPrep AI</h1>
             <p>RSSB Computer Instructor Exam Preparation</p>
+            <span class="login-mode-pill">${this.useCloud ? '<i class="fas fa-cloud"></i> Cloud Sync Ready' : '<i class="fas fa-mobile-alt"></i> Device Mode • Offline Ready'}</span>
           </div>
 
           <div class="login-tabs">
@@ -46,11 +49,16 @@ export class LoginView {
               <input type="password" id="auth-password" placeholder="Enter password" autocomplete="${this.mode === 'register' ? 'new-password' : 'current-password'}" required />
             </div>
 
+            ${this.notice ? `<div class="login-notice"><i class="fas fa-info-circle"></i> ${this.notice}</div>` : ''}
             ${this.error ? `<div class="login-error"><i class="fas fa-exclamation-circle"></i> ${this.error}</div>` : ''}
 
             <button type="submit" class="glow-btn login-submit" ${this.isLoading ? 'disabled' : ''}>
               ${this.isLoading ? '<i class="fas fa-spinner fa-spin"></i> Please wait...' :
                 this.mode === 'login' ? '<i class="fas fa-sign-in-alt"></i> Sign In' : '<i class="fas fa-user-plus"></i> Create Account'}
+            </button>
+
+            <button type="button" id="btn-demo-guest" class="outline-btn login-guest-btn" ${this.isLoading ? 'disabled' : ''}>
+              <i class="fas fa-rocket"></i> Continue as Demo Guest
             </button>
           </form>
 
@@ -159,6 +167,40 @@ export class LoginView {
           border-radius: 10px;
           font-size: 0.85rem;
           display: flex; align-items: center; gap: 8px;
+          text-align: left;
+        }
+        .login-notice {
+          background: rgba(56, 189, 248, 0.12);
+          border: 1px solid rgba(56, 189, 248, 0.35);
+          color: var(--accent-cyan);
+          padding: 10px 14px;
+          border-radius: 10px;
+          font-size: 0.82rem;
+          display: flex; align-items: center; gap: 8px;
+          text-align: left;
+        }
+        .login-mode-pill {
+          display: inline-flex;
+          align-items: center;
+          gap: 6px;
+          margin-top: 10px;
+          font-size: 0.72rem;
+          font-weight: 600;
+          padding: 4px 10px;
+          border-radius: 999px;
+          background: rgba(99, 102, 241, 0.12);
+          border: 1px solid var(--panel-border);
+          color: var(--text-secondary);
+        }
+        .login-guest-btn {
+          width: 100%;
+          padding: 11px;
+          font-size: 0.88rem;
+          border-radius: 12px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
         }
         .login-submit {
           width: 100%; padding: 14px;
@@ -189,37 +231,45 @@ export class LoginView {
     const tabRegister = container.querySelector('#tab-register');
     const switchToRegister = container.querySelector('#switch-to-register');
     const switchToLogin = container.querySelector('#switch-to-login');
+    const guestBtn = container.querySelector('#btn-demo-guest');
     const form = container.querySelector('#auth-form');
 
     if (tabLogin) {
       tabLogin.addEventListener('click', () => {
-        this.mode = 'login'; this.error = ''; this.render(container);
+        this.mode = 'login'; this.error = ''; this.notice = ''; this.render(container);
       });
     }
     if (tabRegister) {
       tabRegister.addEventListener('click', () => {
-        this.mode = 'register'; this.error = ''; this.render(container);
+        this.mode = 'register'; this.error = ''; this.notice = ''; this.render(container);
       });
     }
     if (switchToRegister) {
       switchToRegister.addEventListener('click', (e) => {
         e.preventDefault();
-        this.mode = 'register'; this.error = ''; this.render(container);
+        this.mode = 'register'; this.error = ''; this.notice = ''; this.render(container);
       });
     }
     if (switchToLogin) {
       switchToLogin.addEventListener('click', (e) => {
         e.preventDefault();
-        this.mode = 'login'; this.error = ''; this.render(container);
+        this.mode = 'login'; this.error = ''; this.notice = ''; this.render(container);
+      });
+    }
+
+    if (guestBtn) {
+      guestBtn.addEventListener('click', () => {
+        storage.loginGuest();
+        if (this.onLoginSuccess) this.onLoginSuccess();
       });
     }
 
     if (form) {
       form.addEventListener('submit', async (e) => {
         e.preventDefault();
-        const usernameOrEmail = container.querySelector('#auth-username')?.value;
-        const password = container.querySelector('#auth-password')?.value;
-        const displayName = container.querySelector('#auth-display-name')?.value;
+        const usernameOrEmail = (container.querySelector('#auth-username')?.value || '').trim();
+        const password = container.querySelector('#auth-password')?.value || '';
+        const displayName = (container.querySelector('#auth-display-name')?.value || '').trim();
 
         if (!usernameOrEmail || !password) {
           this.error = 'Please fill in all fields';
@@ -229,32 +279,69 @@ export class LoginView {
 
         this.isLoading = true;
         this.error = '';
+        this.notice = '';
         this.render(container);
 
         try {
           if (this.useCloud) {
-            // Supabase Auth (email/password)
             if (this.mode === 'register') {
-              await supabaseService.register(usernameOrEmail, password, displayName || usernameOrEmail.split('@')[0]);
+              const res = await supabaseService.register(usernameOrEmail, password, displayName || usernameOrEmail.split('@')[0]);
+              if (res?.user && !res?.session) {
+                this.isLoading = false;
+                this.mode = 'login';
+                this.notice = 'Account created! Verify your email link, then sign in (or use Demo Guest).';
+                this.render(container);
+                return;
+              }
             } else {
               await supabaseService.login(usernameOrEmail, password);
             }
           } else {
-            // Local Auth (localStorage)
             if (this.mode === 'register') {
               await storage.register(usernameOrEmail, password, displayName);
             } else {
               await storage.login(usernameOrEmail, password);
             }
           }
-          // Success
           if (this.onLoginSuccess) this.onLoginSuccess();
         } catch (err) {
-          let msg = err.message;
+          if (this.useCloud && supabaseService.isNetworkFailure(err)) {
+            // Cloud Supabase unreachable: automatically fall back to local device auth!
+            this.useCloud = false;
+            try {
+              if (this.mode === 'register') {
+                await storage.register(usernameOrEmail, password, displayName || usernameOrEmail.split('@')[0]);
+                if (this.onLoginSuccess) this.onLoginSuccess();
+                return;
+              } else {
+                const users = storage.getAllUsers();
+                const localKey = usernameOrEmail.toLowerCase().trim();
+                if (users[localKey]) {
+                  await storage.login(usernameOrEmail, password);
+                  if (this.onLoginSuccess) this.onLoginSuccess();
+                  return;
+                }
+                this.error = 'Cloud auth is unavailable offline. Create a local account on this device or tap Continue as Demo Guest.';
+                this.mode = 'register';
+                this.isLoading = false;
+                this.render(container);
+                return;
+              }
+            } catch (localErr) {
+              this.error = localErr.message;
+              this.isLoading = false;
+              this.render(container);
+              return;
+            }
+          }
+
+          let msg = err.message || 'Authentication failed';
           if (msg.includes('already registered')) msg = 'This email is already registered';
           else if (msg.includes('Invalid login')) msg = 'Incorrect email or password';
+          else if (msg.includes('Email not confirmed')) msg = 'Please verify your email first, or continue as Demo Guest';
           else if (msg.includes('invalid_email')) msg = 'Please enter a valid email';
           else if (msg.includes('weak_password')) msg = 'Password must be at least 6 characters';
+          else if (msg === 'User not found') msg = 'No account found on this device. Switch to Create Account or tap Demo Guest.';
           this.error = msg;
           this.isLoading = false;
           this.render(container);

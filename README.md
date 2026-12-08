@@ -8,8 +8,8 @@ It runs as a premium, high-fidelity **Progressive Web App (PWA)** and is compile
 
 ## 🚀 Quick Access & Deployment
 
-* **🌐 Web Platform:** Hosted and deployed on Vercel.
-* **🤖 Android Application:** **[Download BCI-Prep APK here](https://raw.githubusercontent.com/R-V-2003/RAHUL_MALI_PORTFOLIO.github.io/main/exam-prep.apk)** (Compiled & optimized for Android devices).
+* **🌐 Web Platform:** **[Launch GovPrep AI (bci-exam-prep.vercel.app)](https://bci-exam-prep.vercel.app/)** (Deployed on Vercel with automatic offline/device-mode auth fallback).
+* **🤖 Android Application:** **[Download BCI-Prep APK here](https://raw.githubusercontent.com/R-V-2003/RAHUL_MALI_PORTFOLIO.github.io/main/exam-prep.apk)** (`govprep-ai.apk` built via Ionic Capacitor).
 
 ---
 

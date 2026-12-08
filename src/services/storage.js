@@ -102,6 +102,22 @@ export const storage = {
     localStorage.removeItem(AUTH_KEYS.CURRENT_USER);
   },
 
+  loginGuest(displayName = 'Guest Aspirant') {
+    const key = 'guest_aspirant';
+    const users = this.getAllUsers();
+    if (!users[key]) {
+      users[key] = {
+        username: key,
+        displayName,
+        createdAt: new Date().toISOString()
+      };
+      localStorage.setItem(AUTH_KEYS.USERS, JSON.stringify(users));
+    }
+    localStorage.setItem(AUTH_KEYS.CURRENT_USER, key);
+    this._initUserDefaults(key);
+    return users[key];
+  },
+
   setCurrentUserFromSupabase(email, displayName) {
     const key = email.toLowerCase().trim();
     localStorage.setItem(AUTH_KEYS.CURRENT_USER, key);
@@ -120,7 +136,7 @@ export const storage = {
   },
 
   async syncFromSupabase(user) {
-    if (!supabaseService.isConfigured()) return;
+    if (!supabaseService.isCloudReachable()) return;
     try {
       const data = await supabaseService.getUserData();
       if (!data) return;
@@ -159,7 +175,7 @@ export const storage = {
   },
 
   async syncToSupabase() {
-    if (!supabaseService.isConfigured()) return;
+    if (!supabaseService.isCloudReachable()) return;
     try {
       const history = this.getTestHistory();
       const streak = this.getStreakInfo();

@@ -76,8 +76,8 @@ export class DashboardView {
         <!-- Row 1 Right: Countdown -->
         <div class="glass-panel bento-countdown" style="padding: 15px; border-radius: 16px; background: linear-gradient(135deg, rgba(99,102,241,0.1) 0%, rgba(15,23,42,0.6) 100%); display: flex; flex-direction: column; justify-content: center;">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px;">
-            <h3 style="font-family: var(--font-heading); font-size: 0.95rem; color: var(--text-primary);"><i class="fas fa-hourglass-half" style="color: var(--brand-primary); margin-right: 8px;"></i> Exam Countdown</h3>
-            <span style="font-size: 0.65rem; color: var(--brand-secondary); font-weight: 700; background: rgba(168,85,247,0.1); padding: 4px 8px; border-radius: 6px;">23 Aug, 2026</span>
+            <h3 style="font-family: var(--font-heading); font-size: 0.95rem; color: var(--text-primary);"><i class="fas fa-hourglass-half" style="color: var(--brand-primary); margin-right: 8px;"></i> Exam Target</h3>
+            <span style="font-size: 0.65rem; color: var(--brand-secondary); font-weight: 700; background: rgba(168,85,247,0.1); padding: 4px 8px; border-radius: 6px;">RSSB BCI</span>
           </div>
           <div id="countdown-timer" style="display: flex; justify-content: space-between; gap: 8px;">
             <!-- Filled dynamically -->
@@ -214,7 +214,18 @@ export class DashboardView {
       const diff = targetDate - now;
 
       if (diff <= 0) {
-        timerContainer.innerHTML = '<div style="color: var(--success); font-weight: bold;">Exam Day!</div>';
+        const studiedCount = storage.getStudiedTopics().length;
+        const testsTaken = storage.getTestHistory().length;
+        timerContainer.innerHTML = `
+          <div style="flex:1;background:rgba(15,23,42,0.5);border:1px solid var(--panel-border);border-radius:10px;padding:10px 8px;text-align:center;">
+            <div style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--accent-cyan);">${studiedCount}/79</div>
+            <div style="font-size:0.65rem;color:var(--text-secondary);text-transform:uppercase;margin-top:4px;">Topics Done</div>
+          </div>
+          <div style="flex:1;background:rgba(15,23,42,0.5);border:1px solid var(--panel-border);border-radius:10px;padding:10px 8px;text-align:center;">
+            <div style="font-family:var(--font-heading);font-size:1.15rem;font-weight:700;color:var(--success);">${testsTaken}</div>
+            <div style="font-size:0.65rem;color:var(--text-secondary);text-transform:uppercase;margin-top:4px;">Mocks Solved</div>
+          </div>
+        `;
         return;
       }
 
@@ -357,8 +368,17 @@ export class DashboardView {
       briefingBox.innerHTML = htmlContent;
 
     } catch (err) {
-      console.error("Failed to load daily briefing", err);
-      briefingBox.innerHTML = `<p style="color: var(--danger);">Failed to load daily briefing. Error: ${err.message}</p>`;
+      console.warn("Daily briefing unavailable:", err);
+      briefingBox.innerHTML = `
+        <div style="color: var(--text-secondary); line-height: 1.6;">
+          <h4 style="font-family:var(--font-heading); color:var(--brand-primary); margin-bottom:8px;">Offline Focus Checklist</h4>
+          <ul style="padding-left:18px;">
+            <li style="margin-bottom:6px;">Solve 2022 <strong>Basic &amp; Senior Computer Instructor</strong> papers under <strong>Previous Papers</strong>.</li>
+            <li style="margin-bottom:6px;">Practice Rajasthan GS &amp; Core CS subjects in <strong>Topic Practice</strong> or <strong>Custom Mocks</strong>.</li>
+            <li>Track syllabus completion across all 79 RSSB BCI topics.</li>
+          </ul>
+        </div>
+      `;
     }
   }
 }

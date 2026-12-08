@@ -154,12 +154,16 @@ export class TestReviewView {
 
     return filtered.map(({ q, idx }) => {
       const userSel = userAnswers[idx];
-      const isCorrect = userSel === q.correctIndex;
+      const hasAnswerKey = q.correctIndex !== null && q.correctIndex !== undefined && q.correctIndex >= 0;
+      const isCorrect = hasAnswerKey && userSel === q.correctIndex;
       const isSkipped = userSel === undefined;
       
       let statusClass = 'skipped';
       let statusText = '<i class="far fa-circle"></i> Skipped';
-      if (isCorrect) {
+      if (!hasAnswerKey && !isSkipped) {
+        statusClass = 'skipped';
+        statusText = '<i class="fas fa-info-circle"></i> Practice / Unkeyed';
+      } else if (isCorrect) {
         statusClass = 'correct';
         statusText = '<i class="fas fa-check-circle"></i> Correct Answer';
       } else if (!isSkipped) {

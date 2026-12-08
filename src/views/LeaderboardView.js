@@ -116,10 +116,15 @@ export class LeaderboardView {
       </div>
     `;
 
-    // Fetch from supabase
-    const rawUsers = await supabaseService.getAllUsersData();
-    const sessionUser = await supabaseService.getCurrentUser();
-    const currentUserId = sessionUser ? sessionUser.id : null;
+    let rawUsers = [];
+    let currentUserId = null;
+    try {
+      rawUsers = await supabaseService.getAllUsersData();
+      const sessionUser = await supabaseService.getCurrentUser();
+      currentUserId = sessionUser ? sessionUser.id : null;
+    } catch {
+      rawUsers = [];
+    }
 
     // Transform raw users into aspirant format
     this.cachedAspirants = rawUsers.map(u => {

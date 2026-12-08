@@ -13,7 +13,7 @@ export class PyqView {
           <p style="color: var(--text-secondary); font-size: 0.85rem; margin-top: 3px;">Solve actual historical papers from the RSSB Rajasthan Computer Instructor 2022 exams under real exam conditions.</p>
         </div>
 
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;">
           <!-- Basic Instructor Card 1 -->
           <div class="glass-panel" style="padding: 24px; display: flex; flex-direction: column; border-radius: 16px;">
             <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px;">

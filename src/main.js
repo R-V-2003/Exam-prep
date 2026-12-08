@@ -23,8 +23,18 @@ import { supabaseService } from './services/supabase.js';
 import { LeaderboardView } from './views/LeaderboardView.js';
 import './styles/leaderboard.css';
 
-// Initialize Vercel Speed Insights
-injectSpeedInsights();
+// Initialize Vercel Speed Insights only on production web origin (never inside Capacitor/localhost)
+if (
+  typeof window !== 'undefined' &&
+  !window.Capacitor?.isNativePlatform?.() &&
+  window.location.protocol === 'https:' &&
+  window.location.hostname !== 'localhost' &&
+  window.location.hostname !== '127.0.0.1'
+) {
+  try {
+    injectSpeedInsights();
+  } catch {}
+}
 
 class App {
   constructor() {
@@ -37,28 +47,39 @@ class App {
   }
 
   async init() {
-    if (supabaseService.isConfigured()) {
-      // Supabase mode: check auth state
-      try {
+    const viewTarget = document.getElementById('view-target');
+    if (viewTarget) {
+      viewTarget.innerHTML = `
+        <div style="display:flex;align-items:center;justify-content:center;min-height:100vh;color:var(--text-secondary);font-family:var(--font-body);">
+          <div style="text-align:center;">
+            <i class="fas fa-circle-notch fa-spin" style="font-size:1.8rem;color:var(--brand-primary);margin-bottom:12px;"></i>
+            <p style="font-size:0.9rem;">Starting GovPrep AI...</p>
+          </div>
+        </div>
+      `;
+    }
+
+    try {
+      const cloudOk = supabaseService.isConfigured() ? await supabaseService.checkCloudHealth(2000) : false;
+      if (cloudOk) {
         const user = await supabaseService.getCurrentUser();
         if (user) {
           storage.setCurrentUserFromSupabase(user.email, user.user_metadata?.display_name);
           await storage.syncFromSupabase(user);
           this.initApp();
-        } else {
-          this.showLogin();
+          return;
         }
-      } catch (err) {
-        console.error("Auth check failed:", err);
-        this.showLogin();
       }
-    } else {
-      // Local mode: check localStorage
+
       if (storage.isLoggedIn()) {
         this.initApp();
       } else {
         this.showLogin();
       }
+    } catch (err) {
+      console.error("Init check fallback:", err);
+      if (storage.isLoggedIn()) this.initApp();
+      else this.showLogin();
     }
   }
 
@@ -74,8 +95,7 @@ class App {
     if (appContainer) appContainer.style.display = 'block';
 
     const loginView = new LoginView(async () => {
-      // On login success, retrieve user credentials if Supabase is active
-      if (supabaseService.isConfigured()) {
+      if (supabaseService.isCloudReachable()) {
         try {
           const user = await supabaseService.getCurrentUser();
           if (user) {
@@ -86,7 +106,6 @@ class App {
           console.error("Post-login auth sync failed:", err);
         }
       }
-      // Initialize the full app
       this.initApp();
     });
 

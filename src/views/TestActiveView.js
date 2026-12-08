@@ -581,7 +581,7 @@ export class TestActiveView {
     
     this.questions.forEach((q, idx) => {
       const userSel = this.userAnswers[idx];
-      if (userSel === undefined) {
+      if (userSel === undefined || q.correctIndex === null || q.correctIndex === undefined || q.correctIndex < 0) {
         skippedCount++;
       } else if (userSel === q.correctIndex) {
         correctCount++;

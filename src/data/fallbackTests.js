@@ -1303,5 +1303,1322 @@ export const fallbackTests = {
     "explanation": ""
   }
 ],
-  BCI_II: []
+  BCI_II: [
+  {
+    "id": "bci_ii_1",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which type of research can be done for the solution of problem related to understanding of difficult concepts in the class?",
+    "options": [
+      "Case study",
+      "Action research",
+      "Interaction analysis",
+      "Fundamental research"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_2",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "To increase the \"Critical thinking\" ability among students, which of the following teaching method is most effective?",
+    "options": [
+      "Project based teaching learning",
+      "Lecture method",
+      "Lecture cum demonstration method",
+      "Inductive-deductive method"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_3",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "You have realised that two students of your class always create a problem in classroom management. What efforts would be made by you?",
+    "options": [
+      "Ask them to stand at the back in the class and punish them",
+      "Observe them continuously by assigning them small projects",
+      "Give no attention on them",
+      "Ask them to go out of the class"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_4",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "What are the applications of \"Essay Questions\"?",
+    "options": [
+      "Check person's ability to make comparison",
+      "Apply principles of new situations",
+      "Communication of ideas",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_5",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Sneha correctly remembers that her father's birthday is before 16th June but after 11th June whereas, her younger brother correctly remembers that their father's birthday is after 13th June but before 18th June and her elder brother correctly remembers that their father's birthday is on an even date. On what date in June, is definitely their father's birthday?",
+    "options": [
+      "16th",
+      "12th",
+      "14th",
+      "Data inadequate"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_7",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which conclusion can be drawn from the given statements?\nStatements: (A) Teaching is an art.",
+    "options": [
+      "Only conclusion (I) follows",
+      "Drawing is also an art",
+      "Neither conclusion (I) nor (II) follows",
+      "Both conclusion (I) and (II) follows"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_8",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Study the following Pie-chart and the table. Answer the question based on them.\n[Figure: A pie chart showing \"Books in bad condition\" by language: Tamil 27%, Kannada 23%, English 20%, Telugu 16%, Hindi 14%. Alongside it is a table showing \"Percentage of total books in library\": Kannada 2%, English 1%, Hindi 6%, Telugu 4%, Tamil 8%.]\nIf the number of Kannada books in bad condition is 92, then total number of English books in the library will be :\nयदि क्षतिग्रस्थ कन्नड़ पुस्तकों की संख्या 92 है, तो पुस्तकालय में अंग्रेजी पुस्तकों की कुल संख्या होगी -",
+    "options": [
+      "1200",
+      "1600",
+      "4800",
+      "4000"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_9",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "If P x Q means P is the brother of Q, P ÷ Q means P is the son of Q and P + Q means P is the sister of Q, then P is the nephew of Q can be represented as -",
+    "options": [
+      "P x R ÷ Q",
+      "P + R x Q ÷ R",
+      "P ÷ R x P + R",
+      "P ÷ R + Q"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_10",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Find the wrong term of the following number series -\n325, 259, 204, 160, 125, 105, 94",
+    "options": [
+      "259",
+      "204",
+      "160",
+      "125"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_11",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "If 'air' is called 'green', 'green' is called 'red', 'red' is called 'sea', 'sea' is called 'blue', 'blue' is called 'water' and 'water' is called 'pink', then what is the colour of grass?",
+    "options": [
+      "Green",
+      "Air",
+      "Red",
+      "Pink"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_12",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In the following question, certain pairs of words are given, out of which the words in all pairs except one, bear a certain relationship. Choose the odd pair.",
+    "options": [
+      "Crime: Punishment",
+      "Judgement: Advocate",
+      "Enterprise: Success",
+      "Exercise: Health"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_13",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "What will be post order traversal of a binary Tree T, if preorder and inorder traversals of T are given by ABCDEF and BADCFE respectively?",
+    "options": [
+      "BDFECA",
+      "BCFDEA",
+      "BFDECA",
+      "BEFDCA"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_14",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following e-mail protocol is used to move messages through the internet from source to destination?",
+    "options": [
+      "SMTP",
+      "IMAP",
+      "POP",
+      "UDP"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_16",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following is not related to format of animation?",
+    "options": [
+      "Flic Format (FLI/FLC)",
+      "MPEG (.mpg)",
+      "Quick time (QT/Moov)",
+      "Amiga (SGI)"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_17",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following is not a valid file extension of an audio file?",
+    "options": [
+      ".wav",
+      ".mp3",
+      ".mid",
+      ".rar"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_18",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Consider the following statements regarding key -\n(I) A super key is an attribute or combination of attributes that uniquely identifies records in a RDBMS table.\n(II) A candidate key is a subset of a super key.\n(III) All super keys are candidate keys but vice versa is not true.",
+    "options": [
+      "Only (I) is true",
+      "Only (II) is true",
+      "(I) and (III) are true",
+      "(I) and (II) are true"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_19",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which is not a type of NoSQL?",
+    "options": [
+      "CouchDB",
+      "MongoDB",
+      "HBase",
+      "QBase"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_20",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Identify the most accurate statement about the application of XML -",
+    "options": [
+      "XML must be used to produce XML and HTML output.",
+      "XML cannot specify or contain presentation information.",
+      "XML is used to describe hierarchically organized information.",
+      "XML performs the conversion of information between different e-business applications."
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_21",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "To maintain materialized view in RDBMS, use _______.",
+    "options": [
+      "Trigger",
+      "Pointer",
+      "Clone object",
+      "None"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_22",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "What is the outcome of the prefix expression +, -, *, 3, 2, /, 8, 4, 1?",
+    "options": [
+      "12",
+      "11",
+      "5",
+      "4"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_23",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following statement contains an error?",
+    "options": [
+      "Select * from emp where empid = 10003;",
+      "Select empid from emp where empid = 1006;",
+      "Select empid from emp;",
+      "Select empid where empid = 10009 and last name = 'GELLER';"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_24",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "The information that gets transformed in encryption is -",
+    "options": [
+      "Plain text",
+      "Parallel text",
+      "Encrypted text",
+      "Decrypted text"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_25",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "A black hole in a DFD is -",
+    "options": [
+      "A data store with no in bound flows",
+      "A data store with only in bound flows",
+      "A data store with more than one in bound flow",
+      "None of these"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_26",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which one of the following is not a software process model?",
+    "options": [
+      "Linear sequential model",
+      "Prototype model",
+      "The spiral model",
+      "COCOMO model"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_27",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following is not a valid Master view option in Microsoft PowerPoint 2016?",
+    "options": [
+      "Notes master",
+      "Outline master",
+      "Slide master",
+      "Handout master"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_28",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In Excel 2016, if you want to insert 3 columns between Column G and H you would -",
+    "options": [
+      "Select column G and right click and select insert for 3 times",
+      "Select column H and right click and select insert for three times",
+      "Select column E, F and G and right click and select insert for three times",
+      "Select column D, E and F and right click and select insert for three times"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_29",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "An IP packet has arrived with the first 8 bits as 01000010. Which of the following is correct?",
+    "options": [
+      "The number of hops this packet can travel is 2",
+      "The total no. of bytes in header is 16 bytes",
+      "The upper layer protocol is ICMP",
+      "The receiver rejects the packet"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_30",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following is a combinational logic circuit that has 2^n input lines and a single output line?",
+    "options": [
+      "Multiplexer",
+      "Demultiplexer",
+      "Encoder",
+      "Decoder"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_31",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "The commonly used protocol for webpage transfer is -",
+    "options": [
+      "HTML",
+      "HTTP",
+      "WML",
+      "WTTP"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_32",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "The correct statement regarding WiFi and Wi-Max technology is/are\n(I) WiFi uses radio waves to create wireless connection, WiMax uses spectrum to deliver connection.\n(II) WiFi is defined under IEEE 802.11x standards, while WiMax is defined under IEEE 802.16y standards.\n(III) WiMax covers comparatively larger area than WiFi.",
+    "options": [
+      "Only (II)",
+      "Only (I) and (II)",
+      "Only (I) and (III)",
+      "(I), (II) and (III)"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_33",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following are correct statements with respect to XML?\n(i) It is used to display data only.\n(ii) XML can be used as a database.\n(iii) XPATH is used to store the IP address of the server.\n(iv) XLL defination is used along with XML to specify the links with other documents.",
+    "options": [
+      "Only (i) and (ii)",
+      "Only (i), (ii) and (iii)",
+      "Only (ii), (iii) and (iv)",
+      "Only (ii) and (iv)"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_34",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Consider the given binary search tree, if the root node will be deleted, the new root can be -\n[Figure: A Binary Search Tree with Root 50. Left child of 50 is 30, right child is 63. Under 30: Left 15, Right 43. Under 15: Left 10, Right 25. Under 43: Left 36, Right 48. Under 63: Left 59, Right 77. Under 77: Left 73, Right 81.]\nदिए गए बाइनरी सर्च ट्री पर विचार करें, यदि root node डिलीट कर दिया जाए, जो नया रूट हो सकता है -",
+    "options": [
+      "43 or 48",
+      "63 or 81",
+      "48 or 59",
+      "30 or 63"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_35",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "What would be the prefix notation for the given equation?\n(a+(b/c)*(d^e)-f)",
+    "options": [
+      "+-a*/^bcdef",
+      "-+a*b/c^def",
+      "-+a*/bc^def",
+      "-+fa*/bc^de"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_36",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Consider the following stack implemented using stack -\n#define SIZE 11\nStruct STACK\n{\nint arr [SIZE];\nint top = -1;\n}\nWhat would be the maximum value of top that does not cause the overflow of the stack?",
+    "options": [
+      "8",
+      "9",
+      "11",
+      "10"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_37",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "What will be the output of the following in MS-Excel?\n=LCM(5,7,35)",
+    "options": [
+      "70",
+      "1225",
+      "12",
+      "35"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_38",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In MS-PowerPoint we can run slide show from beginning using _____ key and from current slide using _____ key.",
+    "options": [
+      "F5, F7",
+      "F6, F8",
+      "F7, Shift+F7",
+      "F5, Shift+F5"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_39",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following view is most suitable to rearrange slide in MS-PowerPoint?",
+    "options": [
+      "Slide Sorter",
+      "Notes Page",
+      "Normal",
+      "Slide Show"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_40",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In context of memory card, SD and MMC stands for -",
+    "options": [
+      "Secure Digital, Multimedia Card",
+      "Secure Data, Memory Management Card",
+      "Safe Data, Mega Memory Card",
+      "Safe Digits, Multimedia Card"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_41",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In MS-Word 'Gutter' is related to -",
+    "options": [
+      "Orientation",
+      "Page size",
+      "Margins",
+      "Equation"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_42",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In context of MS-Word, fill in the blank\n\"Create a _____ to assign a name to a specific point in a document\".",
+    "options": [
+      "ClipArt",
+      "Cross-reference",
+      "Hyperlink",
+      "Bookmark"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_43",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Decorative text in MS-Word document is called -",
+    "options": [
+      "Bookmark",
+      "WordArt",
+      "SmartArt",
+      "ClipArt"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_44",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following is not a system software?",
+    "options": [
+      "Programming language translators",
+      "Utility programs",
+      "Database software",
+      "Operating system"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_45",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which is the largest unit of storage among the following?",
+    "options": [
+      "Terabyte",
+      "Kilobyte",
+      "Megabyte",
+      "Gigabyte"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_46",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following is not a first generation computer?",
+    "options": [
+      "ENIAC",
+      "PDP-11",
+      "UNIVAC-I",
+      "IBM-701"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_47",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following is used by banking industry to handle large volume of cheques?",
+    "options": [
+      "Digitizer",
+      "MICR",
+      "Barcode reader",
+      "Captcha"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_48",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "If three threads are trying to share a single object at the same time which condition will arise in the scenario?",
+    "options": [
+      "Time-lapse",
+      "Critical situation",
+      "Race condition",
+      "Recursion"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_49",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In relational database minimal super keys is known as -",
+    "options": [
+      "Primary keys",
+      "Foreign keys",
+      "Candidate keys",
+      "Reference keys"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_50",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In decision table left-lower quadrant is called -",
+    "options": [
+      "Condition entry",
+      "Condition stub",
+      "Action entry",
+      "Action stub"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_51",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In context of information gathering, ranking scale questions ask the respondants to -",
+    "options": [
+      "Choose one among given answer choices",
+      "Rank list of items in order of importance",
+      "Mark a level of satisfaction on a given scale",
+      "Say Yes or No"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_52",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "A relation in which every non-key attribute is fully functionally dependent on the primary key and which has no transitive dependencies is in -",
+    "options": [
+      "5NF",
+      "3NF",
+      "4NF",
+      "BCNF"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_53",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which one is measure of software complexity?",
+    "options": [
+      "Number of lines of code (LOC)",
+      "Number of man years",
+      "Number of function points (FP)",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_54",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "The test levels are performed in which of the following order?",
+    "options": [
+      "Unit, Integration, System, Acceptance",
+      "It is based on nature of the project",
+      "Unit, Integration, Acceptance, System",
+      "Unit, System, Integration, Acceptance"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_55",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which testing focuses on heavily testing of one particular module?",
+    "options": [
+      "Gorilla testing",
+      "Fuzz testing",
+      "Inter system testing",
+      "Breadth testing"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_56",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "The first step to the system study project is to -",
+    "options": [
+      "Define system performance criteria",
+      "Describe information needs",
+      "Staff for the study project",
+      "Announce the study project"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_57",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following memory is used to minimize memory-processor speed mismatch?",
+    "options": [
+      "UVEPROM",
+      "Flash memory",
+      "DVD",
+      "Cache memory"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_58",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following methods will create string in Java?\nI: String S1 = \"Hello Java\";\nII: String S2 = new String(\"Hello Java\");",
+    "options": [
+      "Only I",
+      "Only II",
+      "Both I and II",
+      "Neither I nor II"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_59",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following are line printer and page printer respectively?",
+    "options": [
+      "Laser Printer, Dot Matrix Printer",
+      "Drum Printer, Band Printer",
+      "Drum Printer, Laser Printer",
+      "Laser Printer, Chain Printer"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_60",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "If SQL command DELETE FROM EMPLOYEE; is executed on relation EMPLOYEE having 'n' tuple in it, _______ will be deleted from relation EMPLOYEE.",
+    "options": [
+      "Zero tuples",
+      "Only first tuple",
+      "All 'n' tuples",
+      "Only last tuple"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_61",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following is valid pair of schema change statements in SQL?",
+    "options": [
+      "DELETE, ALTER",
+      "DROP, UPDATE",
+      "DROP, ALTER",
+      "DELETE, UPDATE"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_62",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Choose true statement:\nI- Binary search is faster than linear search.\nII- Binary search may not be applied on all the input lists on which linear search can be applied.",
+    "options": [
+      "Only I",
+      "Only II",
+      "Both I and II",
+      "Neither I nor II"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_65",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following database object does not physically exist?",
+    "options": [
+      "Base table",
+      "Index",
+      "View",
+      "None of the above"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_66",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following is not a super key in a relational schema with attributes V, W, X, Y, Z and primary key VY?",
+    "options": [
+      "VXYZ",
+      "VWXZ",
+      "VWXY",
+      "VWXYZ"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_67",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Match the following -\nList - I (सूची-I)\n(a) DDL\n(b) DML\n(c) TCL\n(d) Binary operation\nList - II (सूची-II)\n(i) LOCK TABLE\n(ii) COMMIT\n(iii) Natural Difference\n(iv) REVOKE",
+    "options": [
+      "a-(ii), b-(i), c-(iii), d-(iv)",
+      "a-(i), b-(ii), c-(iv), d-(iii)",
+      "a-(iii), b-(ii), c-(i), d-(iv)",
+      "a-(iv), b-(i), c-(ii), d-(iii)"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_68",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In tuple relational calculus P1 -> P2 is equivalent to -",
+    "options": [
+      "~P1 V P2",
+      "P1 V P2",
+      "P1 ^ P2",
+      "P1 ^ ~P2"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_69",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the operations constitute a basic set of operations for manipulating relational data?",
+    "options": [
+      "Predicate calculus",
+      "Relational calculus",
+      "Relational algebra",
+      "None of these"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_70",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Network layer firewall works as a -",
+    "options": [
+      "Frame filter",
+      "Packet filter",
+      "Both (A) and (B)",
+      "None of these"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_71",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "_______ is malicious software that alters the regular functionality of an OS, takes full control on the targeted system and acts as the system administrator on the victim's system.",
+    "options": [
+      "Spyware",
+      "Virus",
+      "Rootkit",
+      "Trojan horse"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_72",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Hacktivism is -",
+    "options": [
+      "a process of break into systems and dig out its information and make it public.",
+      "gaining access to systems with an intention to fix the identified weaknesses.",
+      "a test technique for an existing internet infrastructure and to find its loopholes.",
+      "the act of hacking a computer system, for politically or socially motivated purpose."
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_73",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Identify the oldest phone hacking technique used by hackers to make free calls?",
+    "options": [
+      "Spamming",
+      "Phreaking",
+      "Cracking",
+      "Phishing"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_74",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "A RAM chip has a capacity of 1024 words of 8 bits each (1kx8). The no. of 2x4 decoders with enable line needed to construct a 16k x 16 RAM from 1kx8 RAM is -",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_75",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "A tiny bootstrap loader program is situated in -",
+    "options": [
+      "Hard disk",
+      "ROM",
+      "BIOS",
+      "None of these"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_76",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which one of the following is usually used in the process of Wi-fi hacking?",
+    "options": [
+      "Aircrack-ng",
+      "Wireshark",
+      "Norton",
+      "All of the above"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_77",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In the ______ encoding scheme, each 24 bits become four 6 bit chunks, and eventually are sent as 32 bits.",
+    "options": [
+      "8 bit",
+      "binary",
+      "base 64",
+      "quoted - printable"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_78",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In FTP, there are three types of ______ stream, block and compressed.",
+    "options": [
+      "file types",
+      "data types",
+      "transmission modes",
+      "None of these"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_79",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Check sum is used for -",
+    "options": [
+      "error correction",
+      "error detection",
+      "Both (A) and (B)",
+      "None of these"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_80",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "What will be the output list after completing first pass of bubble sort on input array 32, 51, 27, 85, 66, 23, 13, 57?",
+    "options": [
+      "32, 27, 51, 66, 23, 13, 57, 85",
+      "32, 51, 27, 66, 23, 13, 57, 85",
+      "27, 33, 51, 23, 13, 57, 66, 85",
+      "23, 13, 27, 33, 51, 57, 66, 85"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_81",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In context of MS-Excel, find the odd one out -",
+    "options": [
+      "Portrait",
+      "Scenario Manager",
+      "Goal seek",
+      "Data table"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_82",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "A special software to create a job queue is called -",
+    "options": [
+      "Linkage editor",
+      "Interpreter",
+      "Drive",
+      "Spooler"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_83",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "What are the forms of password cracking techniques?",
+    "options": [
+      "AttackSyllable",
+      "AttackBrute forcing",
+      "AttackHybrid",
+      "All of the above"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_84",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Choose the incorrect statement -",
+    "options": [
+      "If a method is declared as final, that method cannot be overridden in sub class.",
+      "Finalize() is a method of java, which called by garbage collector thread before removing an object from the memory.",
+      "If a class is declared final, it cannot be inherited. If you do so it will give you compile-time error.",
+      "If we declare any variable as final, the value of the variable can be modified in final method."
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_85",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "How many states can be processed in operating system?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_86",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "An INT file in Windows 95 is -",
+    "options": [
+      "A program file",
+      "A message file",
+      "A text file",
+      "Link file"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_87",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "A counting semaphore was initialized to 8. Then 12 P (wait) operations and 7 V (signal) operations were completed on this semaphore. The resulting value of semaphore is -",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "1"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_88",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following statements is/are true regarding JAVA?\nA. Constants that cannot be changed are declared using the 'Static' keyword.\nB. A class can only inherit one class that can implement multiple interfaces.",
+    "options": [
+      "A is true",
+      "B is true",
+      "Both (A) and (B) are true",
+      "Neither (A) nor (B) is true"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_89",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In Artificial intelligence (AI) which agent deals with happy and unhappy state?",
+    "options": [
+      "Simple reflex agent",
+      "Model based agent",
+      "Learning agent",
+      "Utility based agent"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_90",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In SQL ______ is an aggregate function.",
+    "options": [
+      "SELECT",
+      "CREATE",
+      "AVG",
+      "MODIFY"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_92",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Assume that p and q are non-zero positive integers, the following program segment will perform -\nWhile (p!=0)\n{\nIf (p>q)\np=p-q;\nelse\nq=q-p;\n}\nprintf(\"%d\",p);",
+    "options": [
+      "Subtract small number from large number",
+      "Compute GCD of the given numbers",
+      "Compute LCM of the given numbers",
+      "The loop will run infinitely"
+    ],
+    "correctIndex": 3,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_93",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Command to open Snipping tool menu to take a screenshot of only a section of your screen -",
+    "options": [
+      "Window key + Ctrl + S",
+      "Window key + Shift + S",
+      "Window key + Alt + X",
+      "Ctrl + Shift + K"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_94",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Find x=?\nIf (356)_8 = (x)_16",
+    "options": [
+      "EE",
+      "EA",
+      "7E",
+      "A8"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_95",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which statement is/are true about Exception handling?\ni. There can be try block without catch block but vice versa is not possible.\nii. There is no limit on the number of catch block corresponding to a try block.\niii. The object must be created of a specific class of which the error has occurred otherwise runtime error will occur.\niv. To execute a code with each and every run of program, the code is written in finally block.",
+    "options": [
+      "i and ii, iv",
+      "Only ii",
+      "Only iii",
+      "ii and iv Only"
+    ],
+    "correctIndex": 0,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_96",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which phase is not included in Virus Life Cycle?",
+    "options": [
+      "Dormant",
+      "Execution",
+      "Start",
+      "Triggering"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_98",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "In C, what are the various types of real data type (floating point data type)?",
+    "options": [
+      "float, long double",
+      "long double, short int",
+      "float, double, long double",
+      "short int, double long int, float"
+    ],
+    "correctIndex": 2,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_99",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "What is the result after execution of the following code if 'a' is 10, 'b' is 5 and 'c' is 10?\nif ((a>b) && (a<=c))\na=a+1;\nelse\nc=c+1;",
+    "options": [
+      "a=10, c=10",
+      "a=11, c=10",
+      "a=10, c=11",
+      "a=11, c=11"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  },
+  {
+    "id": "bci_ii_100",
+    "subject": "Computer Science",
+    "topic": "PYQ 2022",
+    "question": "Which of the following declarations is incorrect in python language?",
+    "options": [
+      "xyzp = 5,000,000",
+      "xyzp = 5000 6000 7000 8000",
+      "x, y, z, p = 5000, 6000, 7000, 8000",
+      "x_y_z_p = 5,000,000"
+    ],
+    "correctIndex": 1,
+    "explanation": ""
+  }
+]
 };
